@@ -60,7 +60,8 @@ export default function ContactPage() {
                 <a
                   href={SITE_CONFIG.whatsappHref}
                   target="_blank"
-                  rel="noopener"
+                  rel="noopener noreferrer"
+                  aria-label="باز کردن واتساپ"
                   className="flex items-center gap-4 p-4 bg-green-50 rounded-xl hover:bg-green-100 transition-colors group"
                 >
                   <div className="inline-flex items-center justify-center w-12 h-12 bg-[#25D366] rounded-xl">
@@ -68,14 +69,13 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <p className="font-semibold text-navy-800">واتساپ</p>
-                    <p className="text-gray-600 text-sm" dir="ltr">
-                      {SITE_CONFIG.whatsapp}
-                    </p>
+                    <p className="text-gray-600 text-sm">ارسال پیام در واتساپ</p>
                   </div>
                 </a>
 
                 <a
                   href={SITE_CONFIG.phoneHref}
+                  aria-label="تماس تلفنی با شانگهای سیتی"
                   className="flex items-center gap-4 p-4 bg-gold-50 rounded-xl hover:bg-gold-100 transition-colors group"
                 >
                   <div className="inline-flex items-center justify-center w-12 h-12 bg-gold-500 rounded-xl">
@@ -83,23 +83,19 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <p className="font-semibold text-navy-800">تلفن</p>
-                    <p className="text-gray-600 text-sm" dir="ltr">
-                      {SITE_CONFIG.phone}
-                    </p>
+                    <p className="text-gray-600 text-sm">برای برقراری تماس کلیک کنید</p>
                   </div>
                 </a>
 
-                <div className="flex items-center gap-4 p-4 bg-gray-50 rounded-xl">
+                <a href={`mailto:${SITE_CONFIG.email}`} className="flex items-center gap-4 p-4 bg-gray-50 rounded-xl">
                   <div className="inline-flex items-center justify-center w-12 h-12 bg-navy-800 rounded-xl">
                     <Mail size={24} className="text-white" />
                   </div>
                   <div>
                     <p className="font-semibold text-navy-800">ایمیل</p>
-                    <p className="text-gray-600 text-sm" dir="ltr">
-                      {SITE_CONFIG.email}
-                    </p>
+                    <p className="text-gray-600 text-sm" dir="ltr">{SITE_CONFIG.email}</p>
                   </div>
-                </div>
+                </a>
 
                 <div className="flex items-center gap-4 p-4 bg-gray-50 rounded-xl">
                   <div className="inline-flex items-center justify-center w-12 h-12 bg-navy-800 rounded-xl">
@@ -117,9 +113,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <p className="font-semibold text-navy-800">ساعات کاری</p>
-                    <p className="text-gray-600 text-sm">
-                      {SITE_CONFIG.workingHours}
-                    </p>
+                    <p className="text-gray-600 text-sm">{SITE_CONFIG.workingHours}</p>
                   </div>
                 </div>
               </div>
@@ -130,7 +124,7 @@ export default function ContactPage() {
                   <a
                     href={EXTERNAL_LINKS.akaytravel.url}
                     target="_blank"
-                    rel="noopener"
+                    rel="noopener noreferrer"
                     className="text-navy-800 font-semibold underline hover:text-gold-600 transition-colors"
                   >
                     {EXTERNAL_LINKS.akaytravel.anchor}
