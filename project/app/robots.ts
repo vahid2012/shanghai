@@ -8,7 +8,8 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/_next/"],
+        // Keep Next.js static assets crawlable; block only private API routes.
+        disallow: ["/api/"],
       },
     ],
     sitemap: "https://shanghaicity.ir/sitemap.xml",
