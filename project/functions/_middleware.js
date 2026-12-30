@@ -1,5 +1,5 @@
 export async function onRequest(context) {
-  const pathname = context.url.pathname;
+  const pathname = new URL(context.request.url).pathname;
   let decodedPath = pathname;
   try {
     decodedPath = decodeURIComponent(pathname);
