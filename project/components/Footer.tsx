@@ -69,23 +69,25 @@ export default function Footer() {
             <h4 className="text-sm font-semibold text-white mb-4">تماس با ما</h4>
             <ul className="space-y-3 text-sm">
               <li>
-                <a href={SITE_CONFIG.whatsappHref} className="flex items-center gap-2 hover:text-gold-500 transition-colors">
+                <a href={SITE_CONFIG.whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="باز کردن واتساپ" className="flex items-center gap-2 hover:text-gold-500 transition-colors">
                   <MessageCircle size={16} className="text-gold-500" />
-                  <span dir="ltr">واتساپ: {SITE_CONFIG.whatsapp}</span>
+                  <span>ارسال پیام در واتساپ</span>
                 </a>
               </li>
               <li>
-                <a href={SITE_CONFIG.phoneHref} className="flex items-center gap-2 hover:text-gold-500 transition-colors">
+                <a href={SITE_CONFIG.phoneHref} aria-label="تماس تلفنی با شانگهای سیتی" className="flex items-center gap-2 hover:text-gold-500 transition-colors">
                   <Phone size={16} className="text-gold-500" />
-                  <span dir="ltr">تلفن: {SITE_CONFIG.phone}</span>
+                  <span>تماس تلفنی</span>
                 </a>
               </li>
-              <li className="flex items-center gap-2">
-                <Mail size={16} className="text-gold-500" />
-                <span dir="ltr">{SITE_CONFIG.email}</span>
+              <li>
+                <a href={`mailto:${SITE_CONFIG.email}`} className="flex items-center gap-2 hover:text-gold-500 transition-colors">
+                  <Mail size={16} className="text-gold-500" />
+                  <span dir="ltr">{SITE_CONFIG.email}</span>
+                </a>
               </li>
-              <li className="flex items-center gap-2">
-                <MapPin size={16} className="text-gold-500" />
+              <li className="flex items-start gap-2">
+                <MapPin size={16} className="text-gold-500 shrink-0 mt-1" />
                 <span>{SITE_CONFIG.address}</span>
               </li>
               <li className="flex items-center gap-2">
