@@ -6,7 +6,8 @@ on:
       - "project/**"
       - ".github/workflows/quality-checks.yml"
   push:
-    branches: [main]
+    branches:
+      - "**"
     paths:
       - "project/**"
       - ".github/workflows/quality-checks.yml"
