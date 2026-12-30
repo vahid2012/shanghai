@@ -1,3 +1,5 @@
+import { SITE_CONFIG } from "@/lib/constants";
+
 type BreadcrumbSchemaItem = {
   name: string;
   href: string;
@@ -19,19 +21,19 @@ type SchemaMarkupProps = {
 
 function buildJsonLd(props: SchemaMarkupProps) {
   const schemas: Record<string, unknown>[] = [];
-  const baseUrl = "https://shanghaicity.ir";
+  const baseUrl = SITE_CONFIG.domain;
 
   if (props.organization) {
     schemas.push({
       "@context": "https://schema.org",
       "@type": "Organization",
-      name: "شانگهای سیتی",
-      alternateName: "Shanghai City",
+      name: SITE_CONFIG.name,
+      alternateName: SITE_CONFIG.nameEn,
       url: baseUrl,
       logo: `${baseUrl}/og-image.jpg`,
       contactPoint: {
         "@type": "ContactPoint",
-        telephone: "+984433465524",
+        telephone: SITE_CONFIG.phoneHref.replace("tel:", ""),
         contactType: "customer service",
         availableLanguage: ["Persian", "Chinese", "English"],
       },
@@ -43,15 +45,17 @@ function buildJsonLd(props: SchemaMarkupProps) {
     schemas.push({
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      name: "شانگهای سیتی",
+      name: SITE_CONFIG.name,
       image: `${baseUrl}/og-image.jpg`,
       url: baseUrl,
-      telephone: "+984433465524",
+      telephone: SITE_CONFIG.phoneHref.replace("tel:", ""),
       priceRange: "$$",
       address: {
         "@type": "PostalAddress",
         addressCountry: "IR",
-        addressLocality: "تبریز",
+        addressRegion: "آذربایجان غربی",
+        addressLocality: "ارومیه",
+        streetAddress: "خیابان تیلا، پلاک ۹",
       },
       openingHours: "Sa-Th 09:00-18:00",
     });
@@ -98,7 +102,7 @@ function buildJsonLd(props: SchemaMarkupProps) {
       },
       publisher: {
         "@type": "Organization",
-        name: "شانگهای سیتی",
+        name: SITE_CONFIG.name,
         logo: {
           "@type": "ImageObject",
           url: `${baseUrl}/og-image.jpg`,

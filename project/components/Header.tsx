@@ -59,10 +59,11 @@ export default function Header() {
             <div className="hidden md:flex items-center gap-3">
               <a
                 href={SITE_CONFIG.phoneHref}
+                aria-label="تماس تلفنی با شانگهای سیتی"
                 className="flex items-center gap-2 bg-gold-500 hover:bg-gold-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors"
               >
                 <Phone size={16} />
-                <span dir="ltr">{SITE_CONFIG.phone}</span>
+                <span>تماس تلفنی</span>
               </a>
             </div>
 
@@ -94,10 +95,11 @@ export default function Header() {
               ))}
               <a
                 href={SITE_CONFIG.phoneHref}
+                aria-label="تماس تلفنی با شانگهای سیتی"
                 className="flex items-center gap-2 bg-gold-500 text-white px-4 py-2.5 rounded-lg text-sm font-medium mt-2"
               >
                 <Phone size={16} />
-                <span dir="ltr">{SITE_CONFIG.phone}</span>
+                <span>تماس تلفنی</span>
               </a>
             </div>
           </nav>
