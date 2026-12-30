@@ -38,21 +38,21 @@ export const EXTERNAL_LINKS = {
 
 export const NAV_LINKS = [
   { href: "/", label: "خانه" },
-  { href: "/import-from-shanghai", label: "واردات" },
-  { href: "/company-registration-shanghai", label: "ثبت شرکت" },
-  { href: "/shipping-logistics", label: "حمل‌ونقل" },
-  { href: "/news-events", label: "اخبار" },
-  { href: "/contact", label: "تماس" },
+  { href: "/import-from-shanghai", label: "واردات از شانگهای" },
+  { href: "/company-registration-shanghai", label: "ثبت شرکت در شانگهای" },
+  { href: "/shipping-logistics", label: "حمل‌ونقل و لجستیک" },
+  { href: "/news-events", label: "اخبار و رویدادهای تجاری چین" },
+  { href: "/contact", label: "تماس با شانگهای سیتی" },
 ];
 
 export const NAV_LINKS_FULL = [
   { href: "/", label: "خانه" },
   { href: "/import-from-shanghai", label: "واردات از شانگهای" },
   { href: "/company-registration-shanghai", label: "ثبت شرکت در شانگهای" },
-  { href: "/shipping-logistics", label: "حمل‌ونقل و لجستیک" },
-  { href: "/news-events", label: "اخبار و رویدادها" },
-  { href: "/about", label: "درباره ما" },
-  { href: "/contact", label: "تماس با ما" },
+  { href: "/shipping-logistics", label: "حمل‌ونقل و لجستیک از چین" },
+  { href: "/news-events", label: "اخبار و رویدادهای تجاری چین" },
+  { href: "/about", label: "درباره شانگهای سیتی" },
+  { href: "/contact", label: "تماس با شانگهای سیتی" },
 ];
 
 export const SERVICES = [
@@ -60,28 +60,54 @@ export const SERVICES = [
     title: "واردات از شانگهای",
     href: "/import-from-shanghai",
     description:
-      "راهنمای کامل واردات کالا از شانگهای: یافتن تأمین‌کننده، کنترل کیفیت، پرداخت و ترخیص",
+      "راهنمای واردات از شانگهای: یافتن تأمین‌کننده، کنترل کیفیت، روش‌های پرداخت و ترخیص",
     icon: "import",
   },
   {
     title: "ثبت شرکت در شانگهای",
     href: "/company-registration-shanghai",
     description:
-      "ثبت WFOE، JV و دفتر نمایندگی در شانگهای با راهنمای مراحل، هزینه‌ها و مالیات",
+      "اطلاعات و مشاوره درباره ساختارهای ثبت شرکت و فعالیت تجاری در شانگهای",
     icon: "company",
   },
   {
-    title: "حمل‌ونقل و لجستیک",
+    title: "حمل‌ونقل و لجستیک از چین",
     href: "/shipping-logistics",
     description:
-      "حمل دریایی، هوایی و ریلی از چین به ایران: هزینه‌ها، زمان ترانزیت و ترخیص گمرکی",
+      "راهنمای حمل دریایی، هوایی و ریلی، هزینه‌ها و ترخیص محموله‌های وارداتی",
     icon: "shipping",
   },
   {
-    title: "اخبار و رویدادها",
+    title: "اخبار و رویدادهای تجاری چین",
     href: "/news-events",
     description:
-      "آخرین اخبار نمایشگاه‌های چین، تغییرات تعرفه و فرصت‌های تجاری با شانگهای",
+      "راهنماهای نمایشگاه‌های چین، اطلاعات بازار و نکات کاربردی تجارت با چین",
     icon: "news",
+  },
+];
+
+export const CONTENT_LINK_GROUPS = [
+  {
+    title: "راهنماهای واردات از چین",
+    links: [
+      { href: "/import-from-shanghai/finding-suppliers", label: "یافتن و ارزیابی تأمین‌کننده در چین" },
+      { href: "/import-from-shanghai/quality-control-guide", label: "کنترل کیفیت کالا پیش از حمل" },
+      { href: "/import-from-shanghai/payment-methods", label: "روش‌های پرداخت به فروشندگان چینی" },
+    ],
+  },
+  {
+    title: "راهنماهای حمل و ترخیص",
+    links: [
+      { href: "/shipping-logistics/sea-freight-costs", label: "هزینه و روش حمل دریایی از چین" },
+      { href: "/shipping-logistics/customs-clearance", label: "مراحل ترخیص گمرکی کالا" },
+    ],
+  },
+  {
+    title: "مقالات و رویدادهای تجاری",
+    links: [
+      { href: "/news-events/canton-fair-supplier-guide", label: "راهنمای تأمین‌کننده‌یابی در کانتون فیر" },
+      { href: "/news-events/ciie-2026", label: "گزارش و راهنمای نمایشگاه CIIE 2026" },
+      { href: "/news-events/tariff-changes-2026", label: "راهنمای استعلام تعرفه واردات در ۱۴۰۵" },
+    ],
   },
 ];
