@@ -114,7 +114,7 @@ export default function HomePage() {
               <a
                 href={SITE_CONFIG.whatsappHref}
                 target="_blank"
-                rel="noopener"
+                rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1DA851] text-white px-6 py-3.5 rounded-lg font-medium transition-all hover:shadow-xl"
               >
                 <MessageCircle size={20} />
@@ -122,10 +122,11 @@ export default function HomePage() {
               </a>
               <a
                 href={SITE_CONFIG.phoneHref}
+                aria-label="تماس تلفنی با شانگهای سیتی"
                 className="flex items-center justify-center gap-2 bg-gold-500 hover:bg-gold-600 text-white px-6 py-3.5 rounded-lg font-medium transition-all hover:shadow-xl"
               >
                 <Phone size={20} />
-                <span dir="ltr">{SITE_CONFIG.phone}</span>
+                تماس تلفنی
               </a>
             </div>
           </div>
