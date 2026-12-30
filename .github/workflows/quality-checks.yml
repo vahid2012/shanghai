@@ -2,7 +2,6 @@ name: Quality checks
 
 on:
   pull_request:
-    branches: [main]
     paths:
       - "project/**"
       - ".github/workflows/quality-checks.yml"
@@ -31,5 +30,10 @@ jobs:
         run: npm ci
       - name: TypeScript check
         run: npm run typecheck
-      - name: Production build
+      - name: Build static site
         run: npm run build
+      - name: Verify Cloudflare Pages export
+        run: |
+          test -f out/index.html
+          test -f out/robots.txt
+          test -f out/sitemap.xml
