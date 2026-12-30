@@ -9,7 +9,7 @@ export const SITE_CONFIG = {
   phone: "04433465524",
   phoneHref: "tel:+984433465524",
   email: "info@shanghaicity.ir",
-  address: "تبریز، ایران",
+  address: "استان آذربایجان غربی، ارومیه، خیابان تیلا، پلاک ۹",
   workingHours: "شنبه تا پنجشنبه، ۹ صبح تا ۶ عصر",
 };
 
